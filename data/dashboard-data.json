@@ -1,84 +1,84 @@
 {
-  "collectedAt": "2026-12-16T21:32:41.143Z",
+  "collectedAt": "2026-12-17T01:59:14.339Z",
   "muApp": {},
   "onchain": {
     "monad": {
-      "AZND": {
-        "address": "0x4917a5ec9fcb5e10f47cbb197abe6ab63be81fe8",
-        "type": "core",
-        "desc": "Asia Dollar",
-        "supply": 16326375,
-        "fetchedAt": "2026-12-16T21:32:21.543Z"
-      },
       "MUBOND": {
         "address": "0x336d414754967c6682b5a665c7daf6f1409e63e8",
         "type": "core",
         "desc": "mu Bond",
         "supply": 927145,
-        "fetchedAt": "2026-12-16T21:32:21.560Z"
+        "fetchedAt": "2026-12-17T01:58:54.928Z"
       },
-      "LOAZND": {
-        "address": "0x9c82eb49b51f7dc61e22ff347931ca32adc6cd90",
+      "AZND": {
+        "address": "0x4917a5ec9fcb5e10f47cbb197abe6ab63be81fe8",
         "type": "core",
-        "desc": "Locked AZND",
-        "supply": 195956,
-        "fetchedAt": "2026-12-16T21:32:21.565Z"
-      },
-      "CLOAZND": {
-        "address": "0xf7a6ab4af86966c141d3c5633df658e5cdb0a735",
-        "type": "lp",
-        "desc": "Compounding loAZND",
-        "supply": 2556,
-        "fetchedAt": "2026-12-16T21:32:21.575Z"
-      },
-      "NLOAZND": {
-        "address": "0x293e2f01a38fe690eb8e570ab952b24b225113a7",
-        "type": "lp",
-        "desc": "Native loAZND",
-        "supply": 142984,
-        "fetchedAt": "2026-12-16T21:32:21.586Z"
-      },
-      "CMUBOND": {
-        "address": "0x92ee4b4d33dc61bd93a88601f29131b08acedbf1",
-        "type": "lp",
-        "desc": "Compounding muBOND",
-        "supply": 15279,
-        "fetchedAt": "2026-12-16T21:32:21.590Z"
+        "desc": "Asia Dollar",
+        "supply": 16326375,
+        "fetchedAt": "2026-12-17T01:58:54.940Z"
       },
       "AZNDAUSD": {
         "address": "0x2d84d79c852f6842abe0304b70bbaa1506add457",
         "type": "lp",
         "desc": "AZND/AUSD LP",
         "supply": 125,
-        "fetchedAt": "2026-12-16T21:32:21.595Z"
+        "fetchedAt": "2026-12-17T01:58:54.943Z"
+      },
+      "NLOAZND": {
+        "address": "0x293e2f01a38fe690eb8e570ab952b24b225113a7",
+        "type": "lp",
+        "desc": "Native loAZND",
+        "supply": 142984,
+        "fetchedAt": "2026-12-17T01:58:54.944Z"
       },
       "MTUSD": {
         "address": "0x0da39b740834090c146dc48357f6a435a1bb33b3",
         "type": "lp",
         "desc": "mtUSD",
         "supply": 72,
-        "fetchedAt": "2026-12-16T21:32:21.607Z"
+        "fetchedAt": "2026-12-17T01:58:54.945Z"
+      },
+      "LOAZND": {
+        "address": "0x9c82eb49b51f7dc61e22ff347931ca32adc6cd90",
+        "type": "core",
+        "desc": "Locked AZND",
+        "supply": 195956,
+        "fetchedAt": "2026-12-17T01:58:54.946Z"
+      },
+      "CMUBOND": {
+        "address": "0x92ee4b4d33dc61bd93a88601f29131b08acedbf1",
+        "type": "lp",
+        "desc": "Compounding muBOND",
+        "supply": 15279,
+        "fetchedAt": "2026-12-17T01:58:54.947Z"
       },
       "MUBONDAUSD": {
         "address": "0x1e8d78e9b3f0152d54d32904b7933f1cfe439df1",
         "type": "lp",
         "desc": "muBOND/AUSD LP",
         "supply": 31,
-        "fetchedAt": "2026-12-16T21:32:21.631Z"
-      },
-      "LOAZNDAZND": {
-        "address": "0x269b47978f4348c96f521658ef452ff85906fcfe",
-        "type": "lp",
-        "desc": "loAZND/AZND LP",
-        "supply": 101,
-        "fetchedAt": "2026-12-16T21:32:21.632Z"
+        "fetchedAt": "2026-12-17T01:58:54.947Z"
       },
       "SBMU": {
         "address": "0x4c0d041889281531ff060290d71091401caa786d",
         "type": "lp",
         "desc": "sbMU",
         "supply": 5995,
-        "fetchedAt": "2026-12-16T21:32:21.636Z"
+        "fetchedAt": "2026-12-17T01:58:54.948Z"
+      },
+      "LOAZNDAZND": {
+        "address": "0x269b47978f4348c96f521658ef452ff85906fcfe",
+        "type": "lp",
+        "desc": "loAZND/AZND LP",
+        "supply": 101,
+        "fetchedAt": "2026-12-17T01:58:54.949Z"
+      },
+      "CLOAZND": {
+        "address": "0xf7a6ab4af86966c141d3c5633df658e5cdb0a735",
+        "type": "lp",
+        "desc": "Compounding loAZND",
+        "supply": 2556,
+        "fetchedAt": "2026-12-17T01:58:54.949Z"
       }
     },
     "eth": {}
@@ -102,7 +102,7 @@
       },
       {
         "week": "2026-09-21",
-        "value": 81
+        "value": 74
       }
     ],
     "wauLatest": 1,
@@ -139,7 +139,7 @@
         "totalUsers": 0
       }
     },
-    "fetchedAt": "2026-12-16T21:32:23.632Z"
+    "fetchedAt": "2026-12-17T01:58:56.651Z"
   },
   "meta": {
     "version": "3.0",
