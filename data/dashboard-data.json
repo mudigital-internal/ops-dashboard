@@ -1,84 +1,84 @@
 {
-  "collectedAt": "2026-12-21T01:48:10.270Z",
+  "collectedAt": "2026-12-21T08:06:10.012Z",
   "muApp": {},
   "onchain": {
     "monad": {
-      "AZND": {
-        "address": "0x4917a5ec9fcb5e10f47cbb197abe6ab63be81fe8",
-        "type": "core",
-        "desc": "Asia Dollar",
-        "supply": 16326375,
-        "fetchedAt": "2026-12-21T01:47:50.656Z"
-      },
       "MUBOND": {
         "address": "0x336d414754967c6682b5a665c7daf6f1409e63e8",
         "type": "core",
         "desc": "mu Bond",
         "supply": 927145,
-        "fetchedAt": "2026-12-21T01:47:50.666Z"
+        "fetchedAt": "2026-12-21T08:05:50.718Z"
       },
-      "MTUSD": {
-        "address": "0x0da39b740834090c146dc48357f6a435a1bb33b3",
-        "type": "lp",
-        "desc": "mtUSD",
-        "supply": 72,
-        "fetchedAt": "2026-12-21T01:47:50.669Z"
-      },
-      "CMUBOND": {
-        "address": "0x92ee4b4d33dc61bd93a88601f29131b08acedbf1",
-        "type": "lp",
-        "desc": "Compounding muBOND",
-        "supply": 15279,
-        "fetchedAt": "2026-12-21T01:47:50.671Z"
-      },
-      "CLOAZND": {
-        "address": "0xf7a6ab4af86966c141d3c5633df658e5cdb0a735",
-        "type": "lp",
-        "desc": "Compounding loAZND",
-        "supply": 2556,
-        "fetchedAt": "2026-12-21T01:47:50.671Z"
-      },
-      "NLOAZND": {
-        "address": "0x293e2f01a38fe690eb8e570ab952b24b225113a7",
-        "type": "lp",
-        "desc": "Native loAZND",
-        "supply": 142984,
-        "fetchedAt": "2026-12-21T01:47:50.672Z"
-      },
-      "SBMU": {
-        "address": "0x4c0d041889281531ff060290d71091401caa786d",
-        "type": "lp",
-        "desc": "sbMU",
-        "supply": 5995,
-        "fetchedAt": "2026-12-21T01:47:50.676Z"
+      "AZND": {
+        "address": "0x4917a5ec9fcb5e10f47cbb197abe6ab63be81fe8",
+        "type": "core",
+        "desc": "Asia Dollar",
+        "supply": 16326375,
+        "fetchedAt": "2026-12-21T08:05:50.744Z"
       },
       "LOAZND": {
         "address": "0x9c82eb49b51f7dc61e22ff347931ca32adc6cd90",
         "type": "core",
         "desc": "Locked AZND",
         "supply": 195956,
-        "fetchedAt": "2026-12-21T01:47:50.677Z"
+        "fetchedAt": "2026-12-21T08:05:50.813Z"
       },
-      "LOAZNDAZND": {
-        "address": "0x269b47978f4348c96f521658ef452ff85906fcfe",
+      "CLOAZND": {
+        "address": "0xf7a6ab4af86966c141d3c5633df658e5cdb0a735",
         "type": "lp",
-        "desc": "loAZND/AZND LP",
-        "supply": 101,
-        "fetchedAt": "2026-12-21T01:47:50.679Z"
+        "desc": "Compounding loAZND",
+        "supply": 2556,
+        "fetchedAt": "2026-12-21T08:05:50.816Z"
+      },
+      "CMUBOND": {
+        "address": "0x92ee4b4d33dc61bd93a88601f29131b08acedbf1",
+        "type": "lp",
+        "desc": "Compounding muBOND",
+        "supply": 15279,
+        "fetchedAt": "2026-12-21T08:05:50.843Z"
+      },
+      "MTUSD": {
+        "address": "0x0da39b740834090c146dc48357f6a435a1bb33b3",
+        "type": "lp",
+        "desc": "mtUSD",
+        "supply": 72,
+        "fetchedAt": "2026-12-21T08:05:50.874Z"
+      },
+      "NLOAZND": {
+        "address": "0x293e2f01a38fe690eb8e570ab952b24b225113a7",
+        "type": "lp",
+        "desc": "Native loAZND",
+        "supply": 142984,
+        "fetchedAt": "2026-12-21T08:05:50.882Z"
       },
       "MUBONDAUSD": {
         "address": "0x1e8d78e9b3f0152d54d32904b7933f1cfe439df1",
         "type": "lp",
         "desc": "muBOND/AUSD LP",
         "supply": 31,
-        "fetchedAt": "2026-12-21T01:47:50.682Z"
+        "fetchedAt": "2026-12-21T08:05:50.884Z"
       },
       "AZNDAUSD": {
         "address": "0x2d84d79c852f6842abe0304b70bbaa1506add457",
         "type": "lp",
         "desc": "AZND/AUSD LP",
         "supply": 125,
-        "fetchedAt": "2026-12-21T01:47:50.778Z"
+        "fetchedAt": "2026-12-21T08:05:50.896Z"
+      },
+      "LOAZNDAZND": {
+        "address": "0x269b47978f4348c96f521658ef452ff85906fcfe",
+        "type": "lp",
+        "desc": "loAZND/AZND LP",
+        "supply": 101,
+        "fetchedAt": "2026-12-21T08:05:50.905Z"
+      },
+      "SBMU": {
+        "address": "0x4c0d041889281531ff060290d71091401caa786d",
+        "type": "lp",
+        "desc": "sbMU",
+        "supply": 5995,
+        "fetchedAt": "2026-12-21T08:05:50.906Z"
       }
     },
     "eth": {}
@@ -98,11 +98,11 @@
       },
       {
         "week": "2026-09-28",
-        "value": 76
+        "value": 70
       }
     ],
     "wauLatest": 1,
-    "wauWoW": -98.68,
+    "wauWoW": -98.57,
     "retentionCohorts": [],
     "referringDomains": [],
     "funnel": {
@@ -135,7 +135,7 @@
         "totalUsers": 0
       }
     },
-    "fetchedAt": "2026-12-21T01:47:52.693Z"
+    "fetchedAt": "2026-12-21T08:05:53.145Z"
   },
   "meta": {
     "version": "3.0",
@@ -156,6 +156,6 @@
     "tvlWoW": null,
     "tvlAbs": null,
     "dauWoW": null,
-    "wauWoW": -98.68
+    "wauWoW": -98.57
   }
 }
