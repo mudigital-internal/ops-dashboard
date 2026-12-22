@@ -8,6 +8,24 @@
         "AZND": 16326375,
         "LOAZND": 195956,
         "MUBOND": 927145,
+        "CMUBOND": 15279,
+        "CLOAZND": 2556,
+        "MTUSD": 72,
+        "NLOAZND": 142984,
+        "AZNDAUSD": 125,
+        "MUBONDAUSD": 31,
+        "LOAZNDAZND": 101,
+        "SBMU": 5995
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "dauLatest": null,
+      "wauLatest": 1,
+      "monadSupplies": {
+        "AZND": 16326375,
+        "LOAZND": 195956,
+        "MUBOND": 927145,
         "CLOAZND": 2556,
         "CMUBOND": 15279,
         "NLOAZND": 142984,
@@ -1598,24 +1616,6 @@
         "AZNDAUSD": 125,
         "MUBONDAUSD": 90,
         "SBMU": 5995
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "dauLatest": null,
-      "wauLatest": 1,
-      "monadSupplies": {
-        "AZND": 16326375,
-        "MUBOND": 927145,
-        "LOAZND": 195956,
-        "CLOAZND": 2556,
-        "CMUBOND": 15279,
-        "NLOAZND": 143792,
-        "AZNDAUSD": 125,
-        "MTUSD": 75,
-        "SBMU": 5995,
-        "MUBONDAUSD": 90,
-        "LOAZNDAZND": 101
       }
     }
   ]
